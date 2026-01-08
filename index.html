@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMAN 9 Balikpapan | Botanical Garden School</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container">
+        <div class="logo">SMAN 9 <span>BALIKPAPAN</span></div>
+        <ul class="nav-links">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+          <li class="mode-toggle">
+            <i class="fas fa-moon" id="dark-btn"></i>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <section id="beranda" class="hero">
+      <div class="hero-content">
+        <h1>Selamat Datang di SMAN 9 Balikpapan</h1>
+        <p>Berakhlak Mulia, Berprestasi, dan Berwawasan Lingkungan.</p>
+        <a href="#profil" class="btn">Pelajari Lebih Lanjut</a>
+      </div>
+    </section>
+
+    <section class="intro-text container">
+        <div class="content-wrapper">
+            <h2>Sekolah Taman Botani (Botanical Garden School)</h2>
+            <p>SMAN 9 Balikpapan bukan sekadar lembaga pendidikan biasa, melainkan sebuah ekosistem belajar yang dikenal dengan julukan <strong>"Botanical Garden School"</strong>. Terletak strategis di kawasan hijau Balikpapan Utara, sekolah ini mengintegrasikan kelestarian hutan kota ke dalam lingkungan belajar sehari-hari untuk menciptakan harmoni antara alam dan edukasi.</p>
+            
+            <h3>Sejarah dan Filosofi Lingkungan</h3>
+            <p>Berdiri dengan semangat pelestarian, SMAN 9 Balikpapan menyadari bahwa lingkungan yang asri secara langsung meningkatkan fokus dan kenyamanan siswa dalam menyerap ilmu. Konsep taman botani ini diimplementasikan melalui penanaman berbagai spesies pohon peneduh, tanaman hias langka, serta apotek hidup yang dikelola secara mandiri oleh para siswa dan staf pengajar.</p>
+            
+            <h3>Keunggulan Ekosistem Belajar</h3>
+            <p>Sebagai peraih predikat <strong>Sekolah Adiwiyata Nasional</strong>, SMAN 9 Balikpapan secara konsisten menjalankan program-program ramah lingkungan. Hal ini mencakup pembibitan tanaman mandiri, sistem pengolahan kompos dari sampah organik sekolah, serta konservasi air hujan yang digunakan kembali untuk pemeliharaan taman. Setiap jengkal tanah di sekolah ini dirancang untuk menjadi Laboratorium Alam bagi siswa kelas IPA maupun IPS.</p>
+            
+            <h3>Fasilitas Berbasis Alam</h3>
+            <p>Selain ruang kelas yang dilengkapi teknologi multimedia, sekolah ini memiliki area terbuka hijau yang luas, saung-saung diskusi di bawah pohon rindang, dan hutan sekolah mini. Fasilitas ini mendukung metode pembelajaran *Outdoor Learning*, di mana siswa tidak hanya belajar dari buku, tetapi juga berinteraksi langsung dengan objek biologi dan lingkungan yang ada di sekitar mereka.</p>
+        </div>
+    </section>
+    </section>
+
+    <section id="profil" class="profil bg-light">
+      <div class="container">
+        <h2 class="section-title">Profil Sekolah</h2>
+        <div class="profil-grid">
+          <div class="profil-img">
+            <img src="sekolah sma9.jpeg" alt="Foto SMAN 9" />
+          </div>
+          <div class="profil-info">
+            <h3>Visi Kami</h3>
+            <p>"Terwujudnya insan yang religius, unggul dalam prestasi, berkarakter bangsa, dan berwawasan lingkungan."</p>
+            <h3>Misi Kami</h3>
+            <ul>
+              <li> Mengembangkan pembelajaran aktif, inovatif, dan kreatif.</li>
+              <li> Menumbuhkan budaya literasi dan disiplin tinggi.</li>
+              <li> Mewujudkan sekolah yang asri dan bebas polusi.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" class="container">
+        <h2 class="section-title">Blog & Informasi Sekolah</h2>
+        <div class="blog-vertical-wrapper">
+      
+          <article class="blog-card-v">
+            <div class="blog-img-v">
+              <img src="penghargaan.png" alt="Penghargaan Adiwiyata"> </div>
+            <div class="blog-text-v">
+              <small>Prestasi Lingkungan -Oktober 2024-</small>
+              <h3>Penghargaan Adiwiyata Mandiri</h3>
+              <p>SMAN 9 Balikpapan sebagai "Botanical Garden School" berhasil meraih predikat Adiwiyata Mandiri...</p>
+              <button class="btn-detail" onclick="openModal('modalAdiwiyata')">Baca Selengkapnya</button>
+            </div>
+          </article>
+      
+          <article class="blog-card-v">
+            <div class="blog-img-v">
+              <img src="unnamed.jpg" alt="Akreditasi Sekolah"> </div>
+            <div class="blog-text-v">
+              <small>Status Pendidikan (2021-2025)</small>
+              <h3>Akreditasi & Status Sekolah</h3>
+              <p>Informasi resmi mengenai pencapaian standar mutu pendidikan nasional di SMAN 9 Balikpapan...</p>
+              <button class="btn-detail" onclick="openModal('modalAkreditasi')">Baca Selengkapnya</button>
+            </div>
+          </article>
+      
+        </div>
+      </section>
+      
+      <div id="modalAdiwiyata" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modalAdiwiyata')">&times;</span>
+          <h2>Penghargaan Adiwiyata Mandiri</h2>
+          <hr>
+          <p>SMAN 9 Balikpapan resmi menyandang status sebagai <strong>Sekolah Adiwiyata Mandiri</strong>. Penghargaan ini merupakan level tertinggi yang diberikan oleh Kementerian Lingkungan Hidup dan Kehutanan RI.</p>
+          <p>Prestasi ini diraih karena SMAN 9 berhasil membina sekolah-sekolah lain di sekitar Balikpapan Utara untuk menerapkan budaya lingkungan, serta konsistensi dalam pengelolaan bank sampah, komposting, dan pelestarian keanekaragaman hayati di lingkungan sekolah.</p>
+        </div>
+      </div>
+      
+      <div id="modalAkreditasi" class="modal">
+        <div class="modal-content">
+          <span class="close" onclick="closeModal('modalAkreditasi')">&times;</span>
+          <h2>Akreditasi & Status Sekolah</h2>
+          <hr>
+          <p>Berdasarkan hasil penilaian Badan Akreditasi Nasional Sekolah/Madrasah (BAN-S/M), SMAN 9 Balikpapan telah berhasil mempertahankan <strong>Akreditasi A (Amat Baik)</strong>.</p>
+          <p>Nilai ini mencakup keunggulan dalam Standar Isi, Standar Proses, Sarana Prasarana, dan Tenaga Pendidik. Dengan status Akreditasi A, SMAN 9 Balikpapan menjamin kualitas mutu pendidikan yang sesuai dengan Standar Nasional Pendidikan (SNP).</p>
+        </div>
+      </div>
+            </article>
+    
+        </div>
+    </section>
+
+    <section id="kontak" class="kontak bg-dark">
+    <div class="container">
+        <h2 class="section-title" style="color: white;">Hubungi Kami</h2>
+        <div class="kontak-wrapper">
+            <div class="kontak-info">
+                <h3>Informasi Layanan</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Alamat:</strong> Jl. Soekarno Hatta KM 16, Karang Joang, Kec. Balikpapan Utara, Kota Balikpapan, Kalimantan Timur 76127</p>
+                <p><i class="fas fa-phone"></i> <strong>Telepon:</strong> (0542) 743456</p>
+                <p><i class="fas fa-envelope"></i> <strong>Email:</strong> info@sman9balikpapan.sch.id</p>
+                <p><i class="fas fa-clock"></i> <strong>Jam Operasional:</strong> Senin - Jumat (07:30 - 16:00 WITA)</p>
+            </div>
+            <div class="kontak-form">
+                <h4 style="margin-bottom: 15px;">Kirim Pertanyaan</h4>
+                <input type="text" placeholder="Nama Lengkap">
+                <input type="email" placeholder="Email Aktif">
+                <textarea placeholder="Apa yang ingin Anda tanyakan mengenai SMAN 9?"></textarea>
+                <button class="btn">Kirim Sekarang</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer>
+      <p>&copy; 2026 SMAN 9 Balikpapan. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

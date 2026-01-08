@@ -1,0 +1,394 @@
+/* RESET & DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-box: border-box;
+}
+body {
+  font-family: "Arial", sans-serif;
+  line-height: 1.6;
+  transition: 0.3s;
+}
+.container {
+  width: 85%;
+  margin: auto;
+  overflow: hidden;
+  padding: 20px 0;
+}
+.bg-light {
+  background: #f4f4f4;
+  padding: 50px 0;
+}
+.bg-dark {
+  background: #1a3c34;
+  color: white;
+  padding: 50px 0;
+}
+
+/* NAVBAR */
+.navbar {
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+}
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1a3c34;
+}
+.logo span {
+  color: #f39c12;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+.nav-links li a:hover {
+  color: #f39c12;
+}
+#dark-btn {
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 20px;
+}
+
+/* HERO */
+.hero {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("hq720.jpg");
+  background-size: cover;
+  background-position: center;
+  /* Ubah height dari 80vh atau 100vh menjadi lebih kecil, misal 400px atau 50vh */
+  height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.btn {
+  background: #f39c12;
+  color: white;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+/* PROFIL & BLOG GRID */
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+.profil-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+}
+/* Untuk Gambar di Profil */
+.profil-img img {
+  width: 100%;
+  max-width: 500px; /* Batasi lebar maksimal gambar profil */
+  height: 350px; /* Tentukan tinggi yang pas */
+  object-fit: cover; /* Agar gambar tidak gepeng saat ukurannya dipaksa */
+  border-radius: 12px;
+}
+
+/* Untuk Gambar di Blog */
+.blog-card img {
+  width: 100%;
+  height: 200px; /* Tinggi seragam untuk semua gambar blog */
+  object-fit: cover; /* Gambar akan terpotong rapi, tidak ditarik/gepeng */
+}
+.blog-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+}
+.blog-card img {
+  width: 100%;
+  hieght: 200px;
+  object-fit: cover;
+}
+.blog-body {
+  padding: 20px;
+}
+
+/* KONTAK */
+.kontak-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.kontak-form input,
+.kontak-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: none;
+}
+
+/* DARK MODE CLASS */
+body.dark-mode {
+  background: #121212;
+  color: #e0e0e0;
+}
+body.dark-mode .navbar {
+  background: #1f1f1f;
+  color: white;
+}
+body.dark-mode .nav-links li a {
+  color: #e0e0e0;
+}
+body.dark-mode .blog-card {
+  background: #1f1f1f;
+  border-color: #333;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111;
+  color: white;
+}
+/* Container Utama Blog */
+.blog-vertical-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px; /* Jarak antar kartu blog */
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Kartu Blog Horizontal */
+.blog-card-horizontal {
+  display: flex; /* Ini kunci agar gambar & teks bersampingan */
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  border: 1px solid #eee;
+}
+
+.blog-card-horizontal:hover {
+  transform: translateY(-5px);
+}
+
+/* Box Gambar */
+.blog-img-box {
+  flex: 1; /* Memberi ruang untuk gambar */
+  min-width: 250px;
+}
+
+.blog-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Agar gambar tidak gepeng */
+}
+
+/* Box Teks */
+.blog-content-box {
+  flex: 2; /* Memberi ruang lebih luas untuk teks */
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.blog-content-box small {
+  color: #f39c12;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.blog-content-box h3 {
+  margin-bottom: 10px;
+  font-size: 1.4rem;
+  color: #1a3c34;
+}
+
+.blog-content-box p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.btn-read {
+  text-decoration: none;
+  color: #fff;
+  background: #1a3c34;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 0.85rem;
+  align-self: flex-start; /* Tombol tidak melebar penuh */
+}
+
+/* Responsif untuk HP (Gambar pindah ke atas lagi kalau layar kecil) */
+@media (max-width: 600px) {
+  .blog-card-horizontal {
+    flex-direction: column;
+  }
+  .blog-img-box {
+    height: 200px;
+  }
+}
+/* MODAL STYLES */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+.modal-content {
+  background-color: #fefefe;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 15px;
+  width: 80%;
+  max-width: 600px;
+  line-height: 1.8;
+  position: relative;
+  animation: slideIn 0.3s;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.close {
+  color: #aaa;
+  position: absolute;
+  right: 20px;
+  top: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #000;
+}
+
+/* Dark Mode untuk Modal */
+body.dark-mode .modal-content {
+  background-color: #222;
+  color: #fff;
+}
+/* Container Utama */
+.blog-vertical-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Kartu Blog Vertikal (Flexbox) */
+.blog-card-v {
+  display: flex; /* Membuat gambar dan teks bersampingan */
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+}
+
+/* Box Gambar (Vertikal) */
+.blog-img-v {
+  flex: 0 0 250px; /* Lebar gambar tetap 250px */
+  height: 300px; /* Tinggi gambar vertikal */
+}
+
+.blog-img-v img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Gambar tidak gepeng */
+}
+
+/* Box Teks di Sebelah Gambar */
+.blog-text-v {
+  flex: 1;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.blog-text-v small {
+  color: #f39c12;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.blog-text-v h3 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+  color: #1a3c34;
+}
+
+.btn-detail {
+  background: #1a3c34;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  width: fit-content;
+  margin-top: 15px;
+}
+
+.btn-detail:hover {
+  background: #f39c12;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 768px) {
+  .blog-card-v {
+    flex-direction: column; /* Gambar pindah ke atas di layar HP */
+  }
+  .blog-img-v {
+    flex: none;
+    width: 100%;
+    height: 200px;
+  }
+}
